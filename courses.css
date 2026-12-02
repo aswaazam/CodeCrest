@@ -1,0 +1,25 @@
+* {
+
+	margin: 0px;
+	padding: 0px;
+}
+
+
+
+.header-container {
+
+	width: 1358px;
+	height: 60px;
+	/*background: yellow;*/
+	margin: auto;
+}
+
+
+.all-courses {
+
+	background: linear-gradient(to left, rgb(30, 8, 8), rgb(48, 13, 13));		
+	width: 1358px;
+	height: 650px;
+}
+
+
